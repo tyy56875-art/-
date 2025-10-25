@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعريف عن الموقع</title>
+    <style>
+        :root{
+  --bg:#071427;
+  --card:#0e1b2a;
+  --muted:#9fb0c4;
+  --accent:#5ee3b4;
+  --accent2:#4dc3ff;
+  --glass:rgba(255,255,255,0.03);
+  --radius:12px;
+  font-family:'Tajawal',sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:
+  radial-gradient(800px 300px at 10% 10%, rgba(77,195,255,0.03), transparent 5%),
+  var(--bg);
+  color:#e8f1f8; -webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+
+/* Header */
+.site-header{backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#071916}
+.title{font-weight:800}
+.subtitle{font-size:12px;color:var(--muted)}
+
+/* Nav */
+.nav{display:flex;gap:18px;align-items:center}
+.nav a{color:var(--muted);font-weight:700;padding:8px 10px;border-radius:8px}
+.nav a:hover{color:var(--accent)}
+
+/* Sections */
+.section{padding:28px 0;border-bottom:1px solid rgba(255,255,255,0.02)}
+.sec-title{font-size:20px;font-weight:900;margin:0 0 8px}
+.sec-sub{color:var(--muted);margin:0 0 18px}
+
+/* Features grid */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.feature-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.feature-card h3{margin:8px 0 6px}
+
+/* Code section */
+.code-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.code-actions{display:flex;gap:8px;align-items:center}
+select{background:var(--card);border:1px solid rgba(255,255,255,0.03);padding:8px;border-radius:8px;color:#e8f1f8}
+.btn{padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted);cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#041916;border:none}
+.code-demo pre{margin:0;border-radius:10px;overflow:auto;padding:18px;background:#0b1622;border:1px solid rgba(255,255,255,0.02)}
+.code-section .ai-response{margin-top:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border-radius:10px;padding:12px;border:1px solid rgba(255,255,255,0.02)}
+.ai-label{font-weight:800;margin-bottom:8px;color:var(--accent)}
+.ai-text{color:var(--muted)}
+
+/* CTA */
+.cta-card{background:linear-gradient(180deg, rgba(77,195,255,0.03), transparent);padding:20px;border-radius:12px;display:flex;justify-content:space-between;align-items:center}
+.cta-buttons{display:flex;gap:10px}
+
+/* Footer */
+.site-footer{padding:18px 0;color:var(--muted);text-align:center}
+
+/* Responsive */
+@media (max-width:900px){
+  .code-header{flex-direction:column;align-items:stretch;gap:10px}
+  .nav{display:none}
+}
+    </style>
+</head>
+<body>
+    
+
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مميزات المنصّة — محرّر ذكي للمطوّرين</title>
+
+  <!-- خطوط وأيقونات -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Prism (تمييز الأكواد) - مستخدم من CDN لأن المكاتب الثقيلة مش مناسبة للـ CSS-only) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" />
+
+  <!-- ملف الـ CSS الخاص بك -->
+  <link rel="stylesheet" href="styles.css" />
+
+
+  
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div>
+          <div class="title">مساعد المبرمج</div>
+          <div class="subtitle">محرّر ذكي ومساعد AI للمطوّرين</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#features">المميزات</a>
+        <a href="#code">عرض الكود</a>
+        <a href="#cta" class="btn primary">جرّب الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- قسم المميزات -->
+  <section id="features" class="section container">
+    <h2 class="sec-title"><i class="fa-solid fa-bolt"></i> مميزات المنصّة</h2>
+    <p class="sec-sub">كل اللي محتاجه المطور في مكان واحد — محرّر أكواد متكامل، مساعد ذكي، ومجتمع نشِط.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <i class="fa-solid fa-robot fa-2x"></i>
+        <h3>مساعد ذكي يفهم الكود</h3>
+        <p>يحلل، يشرح، ويقترح تحسينات عملية — كأنك بتسأل زميل متمرس.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-code fa-2x"></i>
+        <h3>محرّر احترافي</h3>
+        <p>تلوين نحوي، إكمال تلقائي، وعرض سريع للأخطاء — تجربة كتابة سلسة.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-people-group fa-2x"></i>
+        <h3>تعامل جماعي</h3>
+        <p>مراجعات كود، مشاركة مشاريع، وقنوات تعاون مدمجة.</p>
+      </div>
+
+      <div class="feature-card">
+        <i class="fa-solid fa-rocket fa-2x"></i>
+        <h3>نشر سريع</h3>
+        <p>ربط CI/CD، خارجية أو داخليّة، ونشر بنقرة واحدة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم عرض الكود التفاعلي -->
+  <section id="code" class="section container code-section">
+    <div class="code-header">
+      <div>
+        <h2 class="sec-title"><i class="fa-solid fa-code"></i> محرّر الأكواد — تجربة مباشرة</h2>
+        <p class="sec-sub">جرب كودًا صغيرًا، انسخه أو اطلب اقتراح تحسينات من المساعد.</p>
+      </div>
+
+      <div class="code-actions">
+        <select id="langSelect" aria-label="لغة الكود">
+          <option value="javascript">JavaScript</option>
+          <option value="python">Python</option>
+          <option value="html">HTML</option>
+        </select>
+        <button id="copyBtn" class="btn"><i class="fa-regular fa-copy"></i> نسخ</button>
+        <button id="suggestBtn" class="btn primary"><i class="fa-solid fa-magic"></i> اقتراح المساعد</button>
+      </div>
+    </div>
+
+    <div class="code-demo">
+      <pre><code id="codeBlock" class="language-javascript">
+// مثال: دالة تحسب مجموع مصفوفة
+function sum(arr) {
+  return arr.reduce((a, b) => a + b, 0);
+}
+
+console.log(sum([3,7,10]));
+      </code></pre>
+    </div>
+
+    <div class="ai-response" id="aiResponse" hidden>
+      <div class="ai-label"><i class="fa-solid fa-robot"></i> اقتراح المساعد</div>
+      <div class="ai-text" id="aiText">…</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="section container cta-section">
+    <div class="cta-card">
+      <h3>عايز توصل للخطوة التالية؟</h3>
+      <p>لو بتحب، أكتبلك كود باكند (Node/Express) يوصل المنصّة بـ API حقيقي — أو أعمل تكامل جاهز مع موديل AI. اختَر وانفّذ.</p>
+      <div class="cta-buttons">
+        <a class="btn primary" href="#">إنشاء حساب تجريبي</a>
+        <a class="btn" href="#">شاهد المستندات</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">© كل الحقوق محفوظة — منصّة مساعد المبرمج</div>
+  </footer>
+
+  <!-- Prism.js (تمييز الأكواد) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-jsx.min.js"></script>
+
+  <!-- ملف الـ JS الخاص -->
+  <script src="app.js"></script>
+
+
+    <script>
+        // app.js — تفاعلات بسيطة: نسخ، تبديل لغة، ومحاكاة اقتراح AI
+document.addEventListener('DOMContentLoaded', function() {
+  const codeBlock = document.getElementById('codeBlock');
+  const copyBtn = document.getElementById('copyBtn');
+  const suggestBtn = document.getElementById('suggestBtn');
+  const aiResponse = document.getElementById('aiResponse');
+  const aiText = document.getElementById('aiText');
+  const langSelect = document.getElementById('langSelect');
+
+  // مساعدة: أمثلة كود لكل لغة
+  const examples = {
+    javascript: `// مثال: دالة تحسب مجموع مصفوفة
+function sum(arr) {
+  return arr.reduce((a, b) => a + b, 0);
+}
+
+console.log(sum([3,7,10]));`,
+    python: `# مثال: دالة تحسب مجموع قائمة
+def sum_list(a):
+    return sum(a)
+
+print(sum_list([3,7,10]))`,
+    html: `<!-- مثال: صفحة بسيطة -->
+<!doctype html>
+<html>
+  <body>
+    <h1>مرحبًا بالعالم</h1>
+  </body>
+</html>`
+  };
+
+  // تهيئة أولية
+  function setCode(lang) {
+    codeBlock.className = 'language-' + (lang === 'html' ? 'markup' : lang);
+    codeBlock.textContent = examples[lang] || '';
+    Prism.highlightElement(codeBlock);
+    if (aiResponse) aiResponse.hidden = true;
+  }
+
+  setCode(langSelect.value);
+
+  langSelect.addEventListener('change', function() {
+    setCode(this.value);
+  });
+
+  // زر نسخ
+  copyBtn.addEventListener('click', async function() {
+    try {
+      await navigator.clipboard.writeText(codeBlock.textContent);
+      copyBtn.innerHTML = '<i class="fa-regular fa-circle-check"></i> تم النسخ';
+      setTimeout(()=> copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i> نسخ', 1500);
+    } catch (e) {
+      alert('فشل النسخ — جرب بطريقة يدوية');
+    }
+  });
+
+  // زر اقتراح المساعد — محاكاة محلياً
+  suggestBtn.addEventListener('click', function() {
+    // اجمع محتوى الكود الحالي
+    const code = codeBlock.textContent;
+    aiResponse.hidden = false;
+    aiText.textContent = 'المساعد يفكر...';
+
+    // محاكاة معالجة (لا انتظار خارجي)
+    setTimeout(()=> {
+      // اقتراحات بسيطة تُعرض كنص
+      if (code.includes('reduce') || code.includes('sum(')) {
+        aiText.textContent = 'ملاحظة: الدالة جيدة. لو عايز تحسّن الأداء مع مصفوفات كبيرة استخدم حلّ بدون التعديلات الجانبية، أو عالج بياناتك قبل التجميع. كما يمكنك إضافة تحقق من نوع المدخلات لضمان الثبات.';
+      } else if (code.trim().startsWith('<')) {
+        aiText.textContent = 'اقتراح: أضف وسم <meta charset="utf-8"> ورؤوس أمان بسيطة. لو عايز تحميل أسرع اضغط على ضغط الموارد (minify).';
+      } else {
+        aiText.textContent = 'اقتراح عام: اختبر الكود بحالات حافة (edge cases)، واكتب اختبارات وحدة بسيطة (unit tests) لتضمن استقرار التغييرات.';
+      }
+    }, 700);
+  });
+});
+    </script>
+</body>
+</html>
